@@ -1,0 +1,4 @@
+{"usage":{"cache_read_input_tokens":0,"input_tokens":0,"output_tokens":0},"transcript":[
+{"content":[{"content":"exit status: 127\n--- stdout ---\n\n--- stderr ---\n/bin/sh: 2: python: not found\ncurl: (23) Failure writing output to destination, passed 16375 returned 0\n","is_error":false,"tool_use_id":"codex-18","type":"tool_result"}],"role":"user"},
+{"content":[{"id":"codex-20","input":{"command":"set -o pipefail\ncurl -fsSL --max-time 15 'https://raw.githubusercontent.com/github/rest-api-description/main/descriptions/api.github.com/api.github.com.json' | python3 -c 'import json,sys; data=json.load(sys.stdin); post=data[\"paths\"][\"/repos/{owner}/{repo}/security-advisories\"][\"post\"]; schema=post[\"requestBody\"][\"content\"][\"application/json\"][\"schema\"]; print(json.dumps(schema, indent=2))'","network":true,"timeout_secs":25},"name":"bash","type":"tool_use"}],"role":"assistant"}
+]}
