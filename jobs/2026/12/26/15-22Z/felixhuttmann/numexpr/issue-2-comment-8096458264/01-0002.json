@@ -1,0 +1,6 @@
+{"usage":{"cache_read_input_tokens":0,"input_tokens":0,"output_tokens":0},"transcript":[
+{"content":[{"content":"exit status: 127\n--- stdout ---\n\n--- stderr ---\n/bin/sh: 1: python: not found\n","is_error":false,"tool_use_id":"codex-12","type":"tool_result"}],"role":"user"},
+{"content":[{"id":"codex-14","input":{"method":"GET","path":"/advisories/GHSA-qx6q-xj35-38gh"},"name":"github","type":"tool_use"}],"role":"assistant"},
+{"content":[{"content":"error: GitHub GET /advisories/GHSA-qx6q-xj35-38gh → 403 Forbidden: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/security-advisories/global-advisories#get-a-global-security-advisory\",\"status\":\"403\"}","is_error":true,"tool_use_id":"codex-14","type":"tool_result"}],"role":"user"},
+{"content":[{"id":"codex-16","input":{"command":"curl -sS --max-time 12 -w '\\nHTTP %{http_code}\\n' https://api.github.com/advisories/GHSA-qx6q-xj35-38gh","network":true,"timeout_secs":30},"name":"bash","type":"tool_use"}],"role":"assistant"}
+]}
