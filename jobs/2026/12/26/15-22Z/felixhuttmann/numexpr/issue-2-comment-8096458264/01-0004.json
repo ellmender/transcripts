@@ -1,0 +1,4 @@
+{"usage":{"cache_read_input_tokens":0,"input_tokens":0,"output_tokens":0},"transcript":[
+{"content":[{"content":"exit status: 127\n--- stdout ---\n\n--- stderr ---\n/bin/sh: 1: python3: not found\n","is_error":false,"tool_use_id":"codex-18","type":"tool_result"}],"role":"user"},
+{"content":[{"id":"codex-20","input":{"command":"curl -fsSL --max-time 15 https://raw.githubusercontent.com/github/docs/main/content/code-security/security-advisories/global-security-advisories/about-the-github-advisory-database.md | rg -i 'pypi|pip|review|repository security advisory' | cut -c1-350","network":true,"timeout_secs":30},"name":"bash","type":"tool_use"}],"role":"assistant"}
+]}
